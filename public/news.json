@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-21T18:29:40.492Z",
+  "generatedAt": "2026-12-22T01:08:24.061Z",
   "items": [
+    {
+      "id": "8153584631f8ae4a",
+      "title": "[K-pop Wrap-up 2026] When K-pop songs found their moment onstage",
+      "url": "https://www.koreaherald.com/article/10976832",
+      "source": "Korea Herald K-pop",
+      "publishedAt": "2026-12-22T00:54:59.000Z",
+      "snippet": "In 2026, a brief dance break helped bring domestic recognition to a boy band already enjoying considerable success overseas, while a concert performance breathed new life into a si...",
+      "description": "In 2026, a brief dance break helped bring domestic recognition to a boy band already enjoying considerable success overseas, while a concert performance breathed new life into a six-year-old track. Even a few lines of spoken English became one of the year's most recognizable K-pop moments. Here are three performances that stood out to The Korea Herald this year. For much of its career since debuting in 2018, Ateez enjoyed considerably more recognition overseas than it did in its home country. Th",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261215.632644dd4fe348b48ea10c835674dd20_T1.png",
+      "tags": [
+        "k-pop",
+        "concert"
+      ]
+    },
+    {
+      "id": "4cd61da4afcb4c50",
+      "title": "[K-pop Wrap-up 2026] The K-pop stories that took us behind the headlines",
+      "url": "https://www.koreaherald.com/article/10976830",
+      "source": "Korea Herald K-pop",
+      "publishedAt": "2026-12-22T00:54:39.000Z",
+      "snippet": "In 2026, The Korea Herald's K-pop coverage followed artists through departures, comebacks and breakthroughs, drawing on interviews and industry sources to bring readers closer to t...",
+      "description": "In 2026, The Korea Herald's K-pop coverage followed artists through departures, comebacks and breakthroughs, drawing on interviews and industry sources to bring readers closer to the decisions behind the headlines. In March, follow-up reporting secured Belift Lab's confirmation that Heeseung would not return to Enhypen despite mounting fan protests. An April exclusive revealed Katseye's Manon would miss the group's Coachella debut while remaining on hiatus. Both addressed questions that had left",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261217.4d3b2861b0424335aa78780c9c622782_T1.jpg",
+      "tags": [
+        "k-pop",
+        "debut"
+      ]
+    },
     {
       "id": "b28abfe943590d2d",
       "title": "K-Pop Idol Addresses Long-Standing Rumors Of Lip Plastic Surgery",
@@ -29,20 +57,6 @@
         "k-pop",
         "idol",
         "debut"
-      ]
-    },
-    {
-      "id": "c44d860b9caade16",
-      "title": "BTS Member Hit With Brutal Criticism For His Actions During Recent Concert",
-      "url": "https://www.koreaboo.com/news/bts-member-brutally-mocked-actions-recent-concert/",
-      "source": "Koreaboo",
-      "publishedAt": "2026-12-21T12:35:38.000Z",
-      "snippet": "\"The difference is brutal...\"",
-      "description": "\"The difference is brutal...\"",
-      "image": "https://image.koreaboo.com/2026/12/FD2870-5-5.jpg",
-      "tags": [
-        "concert",
-        "bts"
       ]
     },
     {
@@ -129,7 +143,7 @@
       "publishedAt": "2026-12-20T15:30:47.000Z",
       "snippet": "Updated December 22 KST: The promotion schedule has been unveiled for ZEROBASEONE’s upcoming album “Fine Control”! Original Article: ZEROBASEONE has kicked off the countdown to the...",
       "description": "Updated December 22 KST: The promotion schedule has been unveiled for ZEROBASEONE’s upcoming album “Fine Control”! Original Article: ZEROBASEONE has kicked off the countdown to their January comeback! On December 21 at midnight KST, ZEROBASEONE released the first teasers for their upcoming return next month. The “BOYS PLANET” group will be releasing their seventh mini… Continue reading Update: ZEROBASEONE Drops Promotion Schedule For “Fine Control” Comeback The post Update: ZEROBASEONE Drops Promotion Schedule For “Fine Control” Comeback appeared first on Soompi.",
-      "image": "/public/placeholder-news.svg",
+      "image": "https://0.soompi.io/wp-content/uploads/2026/12/21002853/ZEROBASEONE-002.jpg",
       "tags": [
         "comeback",
         "album"
