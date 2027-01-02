@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2027-01-02T11:53:02.113Z",
+  "generatedAt": "2027-01-02T17:46:03.926Z",
   "items": [
+    {
+      "id": "2c4bde7926c935a2",
+      "title": "K-Pop Girl Group Idol-Turned-Soloist Sparks Buzz With Drastically Changed Visuals In Latest Performance",
+      "url": "https://www.koreaboo.com/news/kpop-girl-group-idol-turned-soloist-sparks-buzz-drastically-changed-visuals-latest-performance/",
+      "source": "Koreaboo",
+      "publishedAt": "2027-01-02T15:03:44.000Z",
+      "snippet": "An original K-Pop girl group member has been continuing her career as a soloist, and her recent stage appearance after a long time has become a hot topic. On December…",
+      "description": "An original K-Pop girl group member has been continuing her career as a soloist, and her recent stage appearance after a long time has become a hot topic. On December…",
+      "image": "https://image.koreaboo.com/2027/01/Victoria-FI-1.jpg",
+      "tags": [
+        "k-pop",
+        "idol"
+      ]
+    },
+    {
+      "id": "e4f1fe9a98fb0537",
+      "title": "BTS’s V And BLACKPINK’s Jennie “Celebrated New Year Together?”— Supposed Evidence Goes Viral",
+      "url": "https://www.koreaboo.com/news/bts-v-blackpink-jennie-new-year-lovestagram/",
+      "source": "Koreaboo",
+      "publishedAt": "2027-01-02T14:38:19.000Z",
+      "snippet": "Many interpreted it as a confirmation of their rumored relationship.",
+      "description": "Many interpreted it as a confirmation of their rumored relationship.",
+      "image": "https://image.koreaboo.com/2027/01/jenniev.jpg",
+      "tags": [
+        "bts",
+        "blackpink"
+      ]
+    },
     {
       "id": "56dae098b741091f",
       "title": "The unofficial businesses that thrive next to K-pop concerts",
@@ -13,20 +41,6 @@
       "tags": [
         "k-pop",
         "concert"
-      ]
-    },
-    {
-      "id": "2d1339683eea9c1b",
-      "title": "OG K-Pop Idol Confesses To Have Been Seriously Ill Following Divorce",
-      "url": "https://www.koreaboo.com/stories/og-kpop-idol-confesses-seriously-ill-following-divorce/",
-      "source": "Koreaboo",
-      "publishedAt": "2027-01-02T04:00:27.000Z",
-      "snippet": "An OG K-Pop idol spoke about how she was seriously ill after her divorce. Recently, a YouTube channel uploaded a video titled “Between harsh truths and comfort. Single mom’s advice...",
-      "description": "An OG K-Pop idol spoke about how she was seriously ill after her divorce. Recently, a YouTube channel uploaded a video titled “Between harsh truths and comfort. Single mom’s advice…",
-      "image": "https://image.koreaboo.com/2027/01/Lee-Ji-Hyun-FI.jpg",
-      "tags": [
-        "k-pop",
-        "idol"
       ]
     },
     {
@@ -109,7 +123,7 @@
       "publishedAt": "2026-12-30T21:37:42.000Z",
       "snippet": "Circle Chart has revealed its chart rankings for the week of December 13 to 19! Album Chart CORTIS’s “GREENGREEN_playextended” topped this week’s physical album chart, followed by...",
       "description": "Circle Chart has revealed its chart rankings for the week of December 13 to 19! Album Chart CORTIS’s “GREENGREEN_playextended” topped this week’s physical album chart, followed by the Weverse version of ENHYPEN’s “THE SIN : PARALLEL WORLD” at No. 2. ZEROBASEONE’s Kim Ji Woong’s solo debut EP “NOISE IN BLUE” entered the chart at No.… Continue reading CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts The post CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts appeared first on Soompi.",
-      "image": "https://0.soompi.io/wp-content/uploads/2026/12/31063821/CORTIS-BESTie-ILLIT-1.jpg",
+      "image": "/public/placeholder-news.svg",
       "tags": [
         "debut",
         "album",
